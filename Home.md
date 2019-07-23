@@ -1,5 +1,36 @@
-Welcome to the NJYI_OO_CarPark_Challenge wiki!
+## # Welcome to the NJYI_OO_CarPark_Challenge wiki!
 
-For a Class Diagram of this project, see vpproject/diagrams/ParkingLotApp-ClassDiagram.jpg 
+### Challenge
+ 
+   Design a Parking Lot using Object Oriented principles.
+ 
+### Requirements
 
-(https://github.com/markschaafsma/NJYI_OO_CarPark_Challenge/vpproject/diagrams/ParkingLotApp-ClassDiagram.jpg)
+  - Able to tell when a spot is available or unavailable.
+  - Spaces can be regular or handicap.
+  - Any car can park in a regular space.
+  - Cars with a handicap identifier can park in handicap spaces.
+  - If handicap spaces are available, handicap cars should park in handicap spaces first.
+  - Each parking spot has a size: small, medium and large.
+  - There are three types of vehicles: small(bikes), medium(cars) and large(trucks).
+  - A small vehicle can park in a small, medium or large spot.
+  - A medium vehicle can park in a medium or large spot.
+  - A large vehicle can park in a large spot.
+  
+### Assumptions
+ 
+  - For this exercise:
+     - No need to cater for vehicles leaving their spots.
+     - No need to implement each method fully, but you should get a sense of how this 
+       application would work in code, and how you code design it most effectively.
+     
+### Output
+  
+  - Printout of where each car parked.
+  - Printout of Parking Lot status summary.
+
+### Design
+
+  For a Class Diagram of this project, see **vpproject/diagrams/ParkingLotApp-ClassDiagram.jpg**
+  in the code repository.
+
