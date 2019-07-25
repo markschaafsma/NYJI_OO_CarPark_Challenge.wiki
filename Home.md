@@ -1,5 +1,9 @@
 ## Welcome to the NJYI_OO_CarPark_Challenge wiki!
 
+### Overview
+
+This repository contains my solution to the LinkedIn Learning course [Nail Your Java Interview - OO Challenge](https://www.linkedin.com/learning/nail-your-java-interview/716810). The following sections of this wiki outlines the challenge and my solution.
+
 ### Challenge
  
  - Design a Parking Lot using Object Oriented principles.
