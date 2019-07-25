@@ -35,3 +35,6 @@
  - Class Diagram available at **vpproject/diagrams/ParkingLotApp-ClassDiagram.jpg** in the code repository.
  - Maven Folder Structure implemented.
  - JUnit testing implemented.
+
+
+![Class Diagram](https://github.com/markschaafsma/NYJI_OO_CarPark_Challenge/vpproject/diagrams/ParkingLotApp-ClassDiagram.jpg)
